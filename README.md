@@ -79,17 +79,17 @@
 ### :zap: My Latest Merged Pull Requests
 <!-- ## Latest Merged Pull Requests -->
 <!--START_SECTION:merged-prs-->
-1. 🎉 Merged PR: [fix: record a call as having thrown regardless of the thrown value #2763](https://github.com/sinonjs/sinon/pull/2763) in **[sinonjs/sinon](https://github.com/sinonjs/sinon)** ⭐9748
-1. 🎉 Merged PR: [fix: do not reset channel unread count on thread read #1835](https://github.com/GetStream/stream-chat-js/pull/1835) in **[GetStream/stream-chat-js](https://github.com/GetStream/stream-chat-js)** ⭐211
+1. 🎉 Merged PR: [fix: record a call as having thrown regardless of the thrown value #2763](https://github.com/sinonjs/sinon/pull/2763) in **[sinonjs/sinon](https://github.com/sinonjs/sinon)** ⭐9749
+1. 🎉 Merged PR: [fix: do not reset channel unread count on thread read #1835](https://github.com/GetStream/stream-chat-js/pull/1835) in **[GetStream/stream-chat-js](https://github.com/GetStream/stream-chat-js)** ⭐210
 1. 🎉 Merged PR: [Support proxy environment variables in GitLab (resolve #1131) #1331](https://github.com/release-it/release-it/pull/1331) in **[release-it/release-it](https://github.com/release-it/release-it)** ⭐9084
 1. 🎉 Merged PR: [feat: support number options in types.enumeration #2299](https://github.com/mobxjs/mobx-state-tree/pull/2299) in **[mobxjs/mobx-state-tree](https://github.com/mobxjs/mobx-state-tree)** ⭐7050
 1. 🎉 Merged PR: [fix: compare typeof against 'undefined' string in supportsAdaptiveStream #2059](https://github.com/livekit/client-sdk-js/pull/2059) in **[livekit/client-sdk-js](https://github.com/livekit/client-sdk-js)** ⭐669
-1. 🎉 Merged PR: [Fix onBecomeObserved not firing when a computed becomes observed while serving a cached value #4694](https://github.com/mobxjs/mobx/pull/4694) in **[mobxjs/mobx](https://github.com/mobxjs/mobx)** ⭐28212
-1. 🎉 Merged PR: [feat(cli): implement interactive shell autocompletion #20082](https://github.com/google-gemini/gemini-cli/pull/20082) in **[google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)** ⭐109503
-1. 🎉 Merged PR: [fix(core): add explicit git identity env vars to prevent sandbox checkpointing error #19775](https://github.com/google-gemini/gemini-cli/pull/19775) in **[google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)** ⭐109503
+1. 🎉 Merged PR: [Fix onBecomeObserved not firing when a computed becomes observed while serving a cached value #4694](https://github.com/mobxjs/mobx/pull/4694) in **[mobxjs/mobx](https://github.com/mobxjs/mobx)** ⭐28213
+1. 🎉 Merged PR: [feat(cli): implement interactive shell autocompletion #20082](https://github.com/google-gemini/gemini-cli/pull/20082) in **[google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)** ⭐109502
+1. 🎉 Merged PR: [fix(core): add explicit git identity env vars to prevent sandbox checkpointing error #19775](https://github.com/google-gemini/gemini-cli/pull/19775) in **[google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)** ⭐109502
 1. 🎉 Merged PR: [fix: RNDeviceInfo is adding AD_ID permission through play-services-iid #1673](https://github.com/react-native-device-info/react-native-device-info/pull/1673) in **[react-native-device-info/react-native-device-info](https://github.com/react-native-device-info/react-native-device-info)** ⭐6679
 1. 🎉 Merged PR: [feat: Add tooltip for branch button in the Legend panel #85](https://github.com/NirmalScaria/le-git-graph/pull/85) in **[NirmalScaria/le-git-graph](https://github.com/NirmalScaria/le-git-graph)** ⭐5856
-1. 🎉 Merged PR: [feat: add skip blur option #1704](https://github.com/callstack/react-native-testing-library/pull/1704) in **[callstack/react-native-testing-library](https://github.com/callstack/react-native-testing-library)** ⭐3431
+1. 🎉 Merged PR: [feat: add skip blur option #1704](https://github.com/callstack/react-native-testing-library/pull/1704) in **[callstack/react-native-testing-library](https://github.com/callstack/react-native-testing-library)** ⭐3432
 1. 🎉 Merged PR: [fix: custom jsx component breaks animation #152](https://github.com/gunnartorfis/sonner-native-toasts/pull/152) in **[gunnartorfis/sonner-native-toasts](https://github.com/gunnartorfis/sonner-native-toasts)** ⭐1369
 1. 🎉 Merged PR: [feat: add group functionality #763](https://github.com/morenoh149/react-native-contacts/pull/763) in **[morenoh149/react-native-contacts](https://github.com/morenoh149/react-native-contacts)** ⭐1710
 1. 🎉 Merged PR: [Fix:  ERR_PNPM_RECURSIVE_EXEC_FIRST_FAIL  Command "prebuild:developme…" and gradle plugin issue with java version #371](https://github.com/obytes/react-native-template-obytes/pull/371) in **[obytes/react-native-template-obytes](https://github.com/obytes/react-native-template-obytes)** ⭐4386
