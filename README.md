@@ -79,7 +79,7 @@
 ### :zap: My Latest Merged Pull Requests
 <!-- ## Latest Merged Pull Requests -->
 <!--START_SECTION:merged-prs-->
-1. 🎉 Merged PR: [fix: record a call as having thrown regardless of the thrown value #2763](https://github.com/sinonjs/sinon/pull/2763) in **[sinonjs/sinon](https://github.com/sinonjs/sinon)** ⭐9749
+1. 🎉 Merged PR: [fix: record a call as having thrown regardless of the thrown value #2763](https://github.com/sinonjs/sinon/pull/2763) in **[sinonjs/sinon](https://github.com/sinonjs/sinon)** ⭐9748
 1. 🎉 Merged PR: [fix: do not reset channel unread count on thread read #1835](https://github.com/GetStream/stream-chat-js/pull/1835) in **[GetStream/stream-chat-js](https://github.com/GetStream/stream-chat-js)** ⭐210
 1. 🎉 Merged PR: [Support proxy environment variables in GitLab (resolve #1131) #1331](https://github.com/release-it/release-it/pull/1331) in **[release-it/release-it](https://github.com/release-it/release-it)** ⭐9086
 1. 🎉 Merged PR: [feat: support number options in types.enumeration #2299](https://github.com/mobxjs/mobx-state-tree/pull/2299) in **[mobxjs/mobx-state-tree](https://github.com/mobxjs/mobx-state-tree)** ⭐7051
